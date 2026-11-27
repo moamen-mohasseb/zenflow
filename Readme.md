@@ -1,6 +1,7 @@
+```
 # ZenFlow — Mindfulness & Gratitude Journaling App
 
-ZenFlow is a modern Android mindfulness and journaling application built with **Kotlin**, **Jetpack Compose (Material 3)**, **Room**, **Dagger Hilt**, **WorkManager**, and **Coroutines & Flow** following **MVVM** and **Clean Architecture** principles. It helps users track daily gratitude entries, practice guided **4-7-8 breathing**, and receive smart daily reminders when they haven't logged an entry yet[cite: 2, 23, 28, 39].
+ZenFlow is a modern Android mindfulness and journaling application built with **Kotlin**, **Jetpack Compose (Material 3)**, **Room**, **Dagger Hilt**, **WorkManager**, and **Coroutines & Flow** following **MVVM** and **Clean Architecture** principles[cite: 2, 6, 8]. It helps users track daily gratitude entries, practice guided **4-7-8 breathing**, and receive smart daily reminders when they haven't logged an entry yet[cite: 2, 23, 28, 39].
 
 ---
 
@@ -56,3 +57,65 @@ app/src/
 │           └── ReminderWorker.kt            # Conditional daily notification worker
 ├── test/                                    # Local JVM unit tests (JUnit4, MockK, Coroutines Test)
 └── androidTest/                             # Instrumented Compose UI tests (createComposeRule)
+
+```
+
+---
+
+## Prerequisites & Tech Stack
+
+* **Android Studio:** Koala (2024.1.1) or newer
+
+
+* **Language & JDK:** Kotlin 1.9+ (`1.9.22`), JDK 17
+
+
+* **SDK Versions:** `compileSdk = 34`, `minSdk = 24`, `targetSdk = 34`
+
+
+* **Core Libraries:** Jetpack Compose (Material 3), Navigation Compose, Room (`2.6.1`), Hilt (`2.50` + `hilt-work:1.1.0`), WorkManager (`2.9.0`), Kotlin Coroutines & Flow
+
+
+
+---
+
+## Getting Started
+
+1. **Open the Project**
+Launch Android Studio and open the project root (`cd0637-Modern-Android-Development-project-main`).
+
+
+2. **Sync Gradle**
+Allow Gradle to download dependencies and run Hilt/Room annotation processing (`kapt`).
+
+
+3. **Run on Emulator or Device**
+Select an Android 13+ (API 33/34) emulator or physical device to test both UI flows and runtime notification permissions.
+
+
+
+---
+
+## Running Tests
+
+### Local Unit Tests (`./gradlew test`)
+
+Verifies repository timestamp range logic, `BreathingViewModel` state transitions with virtual time (`advanceTimeBy`), and `JournalViewModel` flow emission and validation.
+
+```bash
+./gradlew test
+
+```
+
+### Instrumented UI Tests (`./gradlew connectedAndroidTest`)
+
+Verifies Compose UI rendering, button callbacks, `onNodeWithTag("journal_input")` typing, and breathing phase labels using `createComposeRule`.
+
+```bash
+./gradlew connectedAndroidTest
+
+```
+
+```
+
+```
