@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.udacity.zenflow.app-mergeDebugResources-61:/values-v23/values-v23.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Moamen Mohasseb\\.gradle\\caches\\8.12\\transforms\\960691b5759d729d905a934a73ba9515\\transformed\\work-runtime-2.9.0\\res\\values-v23\\values-v23.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,121",
+                        "endColumns": "65,62",
+                        "endOffsets": "116,179"
+                    }
+                }
+            ]
+        }
+    ]
+}
