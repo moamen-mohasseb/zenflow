@@ -1,4 +1,3 @@
-```
 # ZenFlow — Mindfulness & Gratitude Journaling App
 
 ZenFlow is a modern Android mindfulness and journaling application built with **Kotlin**, **Jetpack Compose (Material 3)**, **Room**, **Dagger Hilt**, **WorkManager**, and **Coroutines & Flow** following **MVVM** and **Clean Architecture** principles[cite: 2, 6, 8]. It helps users track daily gratitude entries, practice guided **4-7-8 breathing**, and receive smart daily reminders when they haven't logged an entry yet[cite: 2, 23, 28, 39].
